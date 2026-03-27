@@ -1,0 +1,2 @@
+# R3Demo
+对Unity的R3进行封装，高性能统一调用入口，监听者只需要维护GameEventDispatcher，发布者只需要管理发布
